@@ -34,6 +34,8 @@ Agents move around the office to talk, narrate what they are doing in plain-lang
 
 When planning is done, the P.O. produces a project documentation PDF that feeds a QA RAG base; the QA agent always creates test cases from that base, with literal citations from the documentation — no base lookup, no scenario, and gaps become declared abstentions instead of assumptions.
 
+The same PDF feeds the developers RAG base: specs are decided during planning and backend and frontend implement in spec driven development, always from the specs retrieved from the base — no base lookup, no code, and gaps go back to the P.O. to decide.
+
 ## Real case: JBC Marketing Digital
 
 **Goal:** extend niche research while keeping sources traceable and enforcing query limits.

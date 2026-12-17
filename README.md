@@ -34,6 +34,8 @@ Os agentes se movem pelo escritório para conversar, narram o que estão fazendo
 
 Ao concluir o planejamento, a P.O. gera um PDF de documentação do projeto que alimenta uma base RAG de QA; o agente de Q.A. cria os casos de teste sempre a partir dessa base, com citação literal da documentação — sem consulta à base, sem cenário, e lacuna vira abstenção declarada em vez de suposição.
 
+O mesmo PDF alimenta a base RAG dos desenvolvedores: as specs são decididas no planejamento e backend e frontend implementam em spec driven development, sempre a partir das specs recuperadas da base — sem consulta à base, sem código, e lacuna volta para a P.O. decidir.
+
 ## Caso real: JBC Marketing Digital
 
 **Objetivo:** ampliar a capacidade de pesquisa de nicho sem perder rastreabilidade das fontes ou ultrapassar os limites de consulta.
