@@ -20,6 +20,18 @@ flowchart LR
 
 A evidência acompanha a versão da mudança. Se um cenário falha, o registro da primeira tentativa não desaparece quando a correção passa. Se não há evidência suficiente, o item segue em aberto. Isso ajuda a revisar entregas por risco e a distinguir “o agente disse que passou” de “o teste registrou que passou”.
 
+## O escritório Dev/QA hoje
+
+Desde dezembro de 2026, essa abordagem roda em um escritório animado de equipe fixa, onde cada agente tem papel, mesa e sala próprios:
+
+- **Orquestrador** — recebe a demanda, delega para o agente apto e acompanha o andamento.
+- **P.O.** — define critérios de aceite e valida o que foi pedido.
+- **Backend** e **Frontend** — implementam em paralelo, cada um na sua frente.
+- **Q.A./revisão** — sala própria, revisa o diff, executa testes e registra evidências.
+- **Aprovador humano** — nenhuma ação consequente sai sem o cartão de **Aprovar/Negar** ao lado dele, com resumo em linguagem humana e detalhe técnico expansível.
+
+Os agentes se movem pelo escritório para conversar, narram o que estão fazendo em balões de linguagem simples e o histórico técnico fica registrado de forma sanitizada — sem prompts, comandos ou segredos. Pedidos de dados fora do fluxo de aprovação são recusados automaticamente. O código do escritório é privado; este repositório é a vitrine pública do método.
+
 ## Caso real: JBC Marketing Digital
 
 **Objetivo:** ampliar a capacidade de pesquisa de nicho sem perder rastreabilidade das fontes ou ultrapassar os limites de consulta.

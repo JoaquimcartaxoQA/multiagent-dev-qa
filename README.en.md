@@ -20,6 +20,18 @@ flowchart LR
 
 Evidence stays with the version it describes. If a test fails, the original result stays visible after the fix passes. If evidence is missing, the item stays open. This helps teams review changes by risk and tell the difference between an agent's claim and a recorded test result.
 
+## The Dev/QA office today
+
+Since December 2026, this approach runs in an animated fixed-team office, where each agent has its own role, desk, and room:
+
+- **Orchestrator** — receives the request, delegates to the right agent, and tracks progress.
+- **P.O.** — defines acceptance criteria and validates what was asked.
+- **Backend** and **Frontend** — implement in parallel, each on its own front.
+- **QA/review** — its own room; reviews the diff, runs tests, and records evidence.
+- **Human approver** — no consequential action goes out without the **Approve/Deny** card next to them, with a plain-language summary and expandable technical detail.
+
+Agents move around the office to talk, narrate what they are doing in plain-language speech bubbles, and the technical history is kept sanitized — no prompts, commands, or secrets. Data requests outside the approval flow are refused automatically. The office code is private; this repository is the public showcase of the method.
+
 ## Real case: JBC Marketing Digital
 
 **Goal:** extend niche research while keeping sources traceable and enforcing query limits.

@@ -10,16 +10,40 @@
   },
   "agents": [
     {
-      "id": "dev-01",
-      "role": "Dev",
+      "id": "orquestrador-01",
+      "role": "Orquestrador",
+      "task": "Delegar e acompanhar a correção",
+      "status": "acompanhando"
+    },
+    {
+      "id": "po-01",
+      "role": "P.O.",
+      "task": "Definir critérios de aceite",
+      "status": "critérios definidos"
+    },
+    {
+      "id": "backend-01",
+      "role": "Backend",
       "task": "Corrigir a validação de data",
       "status": "v2 entregue"
     },
     {
+      "id": "frontend-01",
+      "role": "Frontend",
+      "task": "Exibir a mensagem de data inválida",
+      "status": "v2 entregue"
+    },
+    {
       "id": "qa-01",
-      "role": "QA",
+      "role": "Q.A./revisão",
       "task": "Retestar o cenário 31/02",
       "status": "v2 aprovada"
+    },
+    {
+      "id": "aprovador-01",
+      "role": "Aprovador humano",
+      "task": "Decidir no cartão Aprovar/Negar",
+      "status": "aprovado"
     }
   ],
   "events": [
@@ -27,8 +51,8 @@
       "runId": "demo-form-001",
       "eventId": "evt-01",
       "timestamp": "2026-11-23T14:00:00Z",
-      "agent": "dev-01",
-      "role": "Dev",
+      "agent": "backend-01",
+      "role": "Backend",
       "type": "entrega",
       "attempt": "v1",
       "title": "Entrega inicial",
@@ -56,8 +80,8 @@
       "runId": "demo-form-001",
       "eventId": "evt-03",
       "timestamp": "2026-11-23T14:08:00Z",
-      "agent": "dev-01",
-      "role": "Dev",
+      "agent": "backend-01",
+      "role": "Backend",
       "type": "correcao",
       "attempt": "v2",
       "title": "Correção entregue",
@@ -79,6 +103,20 @@
         "expected": "Bloquear 31/02 e exibir “Data inválida”.",
         "actual": "Envio bloqueado; aviso “Data inválida”.",
         "result": "passou"
+      }
+    },
+    {
+      "runId": "demo-form-001",
+      "eventId": "evt-05",
+      "timestamp": "2026-11-23T14:16:00Z",
+      "agent": "aprovador-01",
+      "role": "Aprovador humano",
+      "type": "aprovacao",
+      "attempt": "v2",
+      "title": "Aprovado pelo humano",
+      "description": "Cartão de aprovação confirmado após a evidência do reteste.",
+      "evidence": {
+        "result": "aprovado"
       }
     }
   ]
