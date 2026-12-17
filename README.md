@@ -32,6 +32,8 @@ Desde dezembro de 2026, essa abordagem roda em um escritório animado de equipe 
 
 Os agentes se movem pelo escritório para conversar, narram o que estão fazendo em balões de linguagem simples e o histórico técnico fica registrado de forma sanitizada — sem prompts, comandos ou segredos. Pedidos de dados fora do fluxo de aprovação são recusados automaticamente. O código do escritório é privado; este repositório é a vitrine pública do método.
 
+Ao concluir o planejamento, a P.O. gera um PDF de documentação do projeto que alimenta uma base RAG de QA; o agente de Q.A. cria os casos de teste sempre a partir dessa base, com citação literal da documentação — sem consulta à base, sem cenário, e lacuna vira abstenção declarada em vez de suposição.
+
 ## Caso real: JBC Marketing Digital
 
 **Objetivo:** ampliar a capacidade de pesquisa de nicho sem perder rastreabilidade das fontes ou ultrapassar os limites de consulta.

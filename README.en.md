@@ -32,6 +32,8 @@ Since December 2026, this approach runs in an animated fixed-team office, where 
 
 Agents move around the office to talk, narrate what they are doing in plain-language speech bubbles, and the technical history is kept sanitized — no prompts, commands, or secrets. Data requests outside the approval flow are refused automatically. The office code is private; this repository is the public showcase of the method.
 
+When planning is done, the P.O. produces a project documentation PDF that feeds a QA RAG base; the QA agent always creates test cases from that base, with literal citations from the documentation — no base lookup, no scenario, and gaps become declared abstentions instead of assumptions.
+
 ## Real case: JBC Marketing Digital
 
 **Goal:** extend niche research while keeping sources traceable and enforcing query limits.
